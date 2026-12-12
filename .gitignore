@@ -1,0 +1,18 @@
+# C and C++ compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Java compiled files
+*.class
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Editor settings
+.vscode/
