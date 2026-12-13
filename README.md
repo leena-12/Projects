@@ -1,6 +1,6 @@
 # Projects
 
-Small programs I wrote while learning programming. Each project has its own folder and runs on its own.
+Some small programs I wrote while learning programming. Each project has its own folder and runs on its own.
 
 ## Projects
 
