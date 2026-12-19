@@ -1,0 +1,60 @@
+def km_to_miles(value):
+    return value * 0.621371
+
+
+def miles_to_km(value):
+    return value / 0.621371
+
+
+def kg_to_pounds(value):
+    return value * 2.20462
+
+
+def pounds_to_kg(value):
+    return value / 2.20462
+
+
+def celsius_to_fahrenheit(value):
+    return value * 9 / 5 + 32
+
+
+def fahrenheit_to_celsius(value):
+    return (value - 32) * 5 / 9
+
+
+conversions = {
+    "1": ("Kilometres to Miles", km_to_miles, "miles"),
+    "2": ("Miles to Kilometres", miles_to_km, "km"),
+    "3": ("Kilograms to Pounds", kg_to_pounds, "lb"),
+    "4": ("Pounds to Kilograms", pounds_to_kg, "kg"),
+    "5": ("Celsius to Fahrenheit", celsius_to_fahrenheit, "°F"),
+    "6": ("Fahrenheit to Celsius", fahrenheit_to_celsius, "°C"),
+}
+
+
+while True:
+    print("\n===== UNIT CONVERTER =====")
+    for key, (name, func, unit) in conversions.items():
+        print(f"{key}. {name}")
+    print("7. Exit")
+
+    choice = input("Enter your choice: ").strip()
+
+    if choice == "7":
+        print("Goodbye!")
+        break
+
+    if choice not in conversions:
+        print("Invalid choice! Please enter 1 to 7.")
+        continue
+
+    name, func, unit = conversions[choice]
+
+    try:
+        value = float(input("Enter the value: "))
+    except ValueError:
+        print("Please enter a valid number.")
+        continue
+
+    result = func(value)
+    print(f"{value} -> {result:.2f} {unit}")
